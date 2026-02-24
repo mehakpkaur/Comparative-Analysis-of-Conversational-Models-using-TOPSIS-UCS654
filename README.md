@@ -72,12 +72,5 @@ Based on TOPSIS analysis with equal weights:
 
 The result shows that GPT-2 provides a strong balance between performance, speed, and computational efficiency when evaluated across multiple criteria.
 
----
-
-## 📎 Repository Contents
-
-- `topsis_conversational.py` → Python implementation
-- Output screenshots
-- Result visualization (if included)
 
 ---
